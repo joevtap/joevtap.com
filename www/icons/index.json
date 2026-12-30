@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "icons": [
+    "miku-boss",
+    "miku-default",
+    "miku-happy",
+    "teto-default",
+    "teto-tired",
+    "teto-working"
+  ]
+}
