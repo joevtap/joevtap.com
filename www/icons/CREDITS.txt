@@ -1,0 +1,16 @@
+Image credits
+
+The miku-*.png and teto-*.png images in this folder are cropped frames from
+the video "Capitalism, Explained by Miku." by the YouTube channel tetomiku:
+https://www.youtube.com/watch?v=x2dWX5BfZ-M
+
+The video features these 3D models, edited by the video's author (clothes,
+faces and movements):
+
+- "Kasane Teto plush" by MyAT
+  https://sketchfab.com/3d-models/kasane-teto-plush-736f0bddd7b349c3a471e85ef7a6771f
+- "Miku Plush" by certified birdbrain
+  https://sketchfab.com/3d-models/miku-plush-55dc018265d341cf87f5c5fb7dbc1160
+
+Both models are licensed under CC BY 4.0:
+https://creativecommons.org/licenses/by/4.0/
